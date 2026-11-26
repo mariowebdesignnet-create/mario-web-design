@@ -63,6 +63,7 @@
   }
 
   .bright-hero-mockup .hero-copy {
+    width: 100%;
     min-height: 310px;
     padding: 25px 20px 22px;
   }

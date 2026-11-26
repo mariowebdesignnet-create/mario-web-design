@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 190" role="img" aria-labelledby="title">
+  <title id="title">MARIO WEB DESIGN logo mark</title>
+  <defs>
+    <linearGradient id="card-blue" x1="26" y1="20" x2="215" y2="172" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0075b4"/>
+      <stop offset=".54" stop-color="#00518f"/>
+      <stop offset="1" stop-color="#062956"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#card-blue)">
+    <path d="M37 0 41 16 58 20 41 24 37 41 33 24 16 20 33 16Z"/>
+    <path d="M84 21 87 30 97 33 87 36 84 46 81 36 71 33 81 30Z"/>
+    <path d="M14 43 17 54 28 57 17 60 14 71 11 60 0 57 11 54Z"/>
+    <path d="m71 48 45 62-26 19-18-26-10 29-36 28Z"/>
+    <path d="m132 104 91-72-12 47-20 7-59 18Z"/>
+    <path d="m95 128 20 30 63-48-16 48h33l29-112-10 51-17 1-66 57-12-18Z"/>
+    <path d="M10 188C68 139 141 102 226 88c-71 9-153 44-216 100Z"/>
+  </g>
+  <path d="M9 178c67-46 141-75 217-85-73 15-152 48-217 85Z" fill="#fff"/>
+</svg>
